@@ -1,0 +1,46 @@
+{
+  "id": "flagship_01",
+  "title": "旗舰关卡 · 昆明湖启程",
+  "text": [
+    "你站在昆明湖边，风从水面吹来，远处有微光闪烁。",
+    "这里是心悦宇宙主线的起点：先观察，再前进。"
+  ],
+  "tags": ["flagship", "intro", "lake"],
+  "mood": {
+    "base": "calm",
+    "intensity": 0.35
+  },
+  "choices": [
+    {
+      "label": "继续前往记忆图书馆",
+      "next": "flagship_02"
+    }
+  ],
+  "meta": {
+    "source": "cloud_bootstrap",
+    "chapter": 1,
+    "word_count": 54,
+    "flagship": true
+  },
+  "world_patch": {
+    "mc": {
+      "tell": "§b[系统]§r 已进入 flagship_01：昆明湖启程。",
+      "spawn": {
+        "type": "villager",
+        "name": "湖畔向导",
+        "offset": { "dx": 2, "dy": 0, "dz": 1 }
+      },
+      "_scene": {
+        "level_id": "flagship_01",
+        "title": "昆明湖启程",
+        "theme": "lakeside_intro",
+        "scene_world": "KunmingLakeStory",
+        "teleport": { "x": 0.5, "y": 70.0, "z": 0.5, "yaw": 0.0, "pitch": 0.0 }
+      }
+    },
+    "variables": {
+      "unlocked": true,
+      "arc_position": "start"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "player_id": "DeepNodeBot",
+  "transitions": [
+    {
+      "player_id": "DeepNodeBot",
+      "from_node": "forest_intro",
+      "transition_id": "forest_intro_to_ancient_temple",
+      "to_node": "ancient_temple",
+      "reason": "auto_best:score=2:event",
+      "input_snapshot": {
+        "mode": "auto_best",
+        "requested_transition_id": null,
+        "current_node": "forest_intro",
+        "transition_candidates": [
+          {
+            "transition_id": "forest_intro_to_camp_life",
+            "target_node": "camp_life",
+            "satisfied": false,
+            "score": 0,
+            "blocked_by": [
+              "scene:village"
+            ]
+          },
+          {
+            "transition_id": "forest_intro_to_ancient_temple",
+            "target_node": "ancient_temple",
+            "satisfied": true,
+            "score": 2,
+            "blocked_by": []
+          }
+        ],
+        "observed_signals": [
+          "collect:rune",
+          "collect:wood",
+          "event:collect",
+          "level_stage:forest"
+        ],
+        "selected_assets": [],
+        "theme_filter": {},
+        "scene_hints": {
+          "preferred_semantics": [
+            "camp",
+            "warm"
+          ],
+          "fallback_root": "camp",
+          "theme_override": "camp"
+        }
+      },
+      "created_at_ms": 1773384447278
+    },
+    {
+      "player_id": "DeepNodeBot",
+      "from_node": "forest_intro",
+      "transition_id": "forest_intro_to_ancient_temple",
+      "to_node": "ancient_temple",
+      "reason": "auto_best:score=2:event",
+      "input_snapshot": {
+        "mode": "auto_best",
+        "requested_transition_id": null,
+        "current_node": "forest_intro",
+        "transition_candidates": [
+          {
+            "transition_id": "forest_intro_to_camp_life",
+            "target_node": "camp_life",
+            "satisfied": false,
+            "score": 0,
+            "blocked_by": [
+              "scene:village"
+            ]
+          },
+          {
+            "transition_id": "forest_intro_to_ancient_temple",
+            "target_node": "ancient_temple",
+            "satisfied": true,
+            "score": 2,
+            "blocked_by": []
+          }
+        ],
+        "observed_signals": [
+          "collect:rune",
+          "collect:wood",
+          "event:collect",
+          "level_stage:forest"
+        ],
+        "selected_assets": [],
+        "theme_filter": {},
+        "scene_hints": {
+          "preferred_semantics": [
+            "camp",
+            "warm"
+          ],
+          "fallback_root": "camp",
+          "theme_override": "camp"
+        }
+      },
+      "created_at_ms": 1773384788863
+    },
+    {
+      "player_id": "DeepNodeBot",
+      "from_node": "forest_intro",
+      "transition_id": "forest_intro_to_ancient_temple",
+      "to_node": "ancient_temple",
+      "reason": "auto_best:score=2:event",
+      "input_snapshot": {
+        "mode": "auto_best",
+        "requested_transition_id": null,
+        "current_node": "forest_intro",
+        "transition_candidates": [
+          {
+            "transition_id": "forest_intro_to_camp_life",
+            "target_node": "camp_life",
+            "satisfied": false,
+            "score": 0,
+            "blocked_by": [
+              "scene:village"
+            ]
+          },
+          {
+            "transition_id": "forest_intro_to_ancient_temple",
+            "target_node": "ancient_temple",
+            "satisfied": true,
+            "score": 2,
+            "blocked_by": []
+          }
+        ],
+        "observed_signals": [
+          "collect:rune",
+          "collect:wood",
+          "event:collect",
+          "level_stage:forest"
+        ],
+        "selected_assets": [],
+        "theme_filter": {},
+        "scene_hints": {
+          "preferred_semantics": [
+            "camp",
+            "warm"
+          ],
+          "fallback_root": "camp",
+          "theme_override": "camp"
+        }
+      },
+      "created_at_ms": 1773384881156
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+backend.pid
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/*.db
+.DS_Store
+
+tools/mc_bot_smoke/node_modules/
+__pycache__/
+*.pyc
+data/*.db
+.env
+backend.pid
+.DS_Store
+server/

@@ -1,0 +1,46 @@
+{
+  "id": "flagship_03",
+  "title": "旗舰关卡 · 风暴之山",
+  "text": [
+    "风雪沿着山脊卷来，呼吸变得清晰而沉重。",
+    "你知道这一次要对抗的不是天气，而是犹疑本身。"
+  ],
+  "tags": ["flagship", "mountain", "resilience"],
+  "mood": {
+    "base": "tense",
+    "intensity": 0.62
+  },
+  "choices": [
+    {
+      "label": "继续主线",
+      "next": "flagship_08"
+    }
+  ],
+  "meta": {
+    "source": "cloud_bootstrap",
+    "chapter": 3,
+    "word_count": 51,
+    "flagship": true
+  },
+  "world_patch": {
+    "mc": {
+      "tell": "§b[系统]§r 已进入 flagship_03：风暴之山。",
+      "spawn": {
+        "type": "villager",
+        "name": "登山者",
+        "offset": { "dx": -1, "dy": 0, "dz": 2 }
+      },
+      "_scene": {
+        "level_id": "flagship_03",
+        "title": "风暴之山",
+        "theme": "mountain_storm",
+        "scene_world": "KunmingLakeStory",
+        "teleport": { "x": 12.5, "y": 68.0, "z": -34.5, "yaw": -10.0, "pitch": 12.0 }
+      }
+    },
+    "variables": {
+      "unlocked": true,
+      "arc_position": "storm"
+    }
+  }
+}

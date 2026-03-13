@@ -1,0 +1,1054 @@
+{
+  "id": "flagship_custom_1773325461380",
+  "title": "森林营地",
+  "text": [
+    "生成场景；森林营地"
+  ],
+  "tags": [],
+  "mood": {
+    "base": "calm",
+    "intensity": 0.5
+  },
+  "choices": [],
+  "meta": {
+    "trng_transaction": {
+      "tx_id": "tx_2708b92eefc2",
+      "base_state_hash": "befe6682a6c32ed55d288ddaf40636b0ee73c37fd48bd8ec91204afa91dba85e",
+      "committed_state_hash": "b450e47a275e671dd891764d7ad74099a3233d2dc6cf18b9dff2a9bf07506cde",
+      "committed_graph_hash": "f327107d68f57381e58cf0f97ae8ebe9bd61a8b227798f708cb60350a90896cc",
+      "commit_timestamp": 1773325461.3863418,
+      "rule_version": "rule_v2_2",
+      "engine_version": "engine_v2_1",
+      "event_count": 2
+    },
+    "scene_generation": {
+      "scene_theme": "森林营地",
+      "scene_hint": "森林",
+      "selected_anchor": "player",
+      "initial_anchor": "player",
+      "final_anchor": "player_safe_ground",
+      "player_pos": {
+        "world": "world",
+        "x": -2.0,
+        "y": 69.0,
+        "z": -1.0
+      },
+      "initial_anchor_pos": {
+        "world": "world",
+        "x": -2.0,
+        "y": 69.0,
+        "z": -1.0
+      },
+      "final_anchor_pos": {
+        "world": "world",
+        "x": -4.0,
+        "y": 69.0,
+        "z": -1.0
+      },
+      "anchor_pos": {
+        "world": "world",
+        "x": -4.0,
+        "y": 69.0,
+        "z": -1.0
+      },
+      "fragments": [],
+      "event_count": 0,
+      "event_plan": [],
+      "scene_graph": {
+        "root": "",
+        "nodes": [],
+        "edges": []
+      },
+      "layout": {
+        "strategy": "radial_v1",
+        "root": "",
+        "positions": {}
+      },
+      "scene_state": {
+        "level_id": "flagship_custom_1773325461380",
+        "root": "",
+        "nodes": [],
+        "edges": [],
+        "positions": {},
+        "spawned_nodes": [],
+        "version": 1
+      },
+      "scene_diff": {
+        "added_nodes": [],
+        "added_edges": [],
+        "added_positions": {},
+        "trigger_event_keys": [
+          "npc_talk",
+          "collect:yellow_wool",
+          "collect:oxeye_daisy",
+          "collect:dirt",
+          "collect:wheat_seeds",
+          "collect:oak_planks"
+        ]
+      },
+      "patch_mode": "full",
+      "incremental_event_count": 0,
+      "incremental_event_plan": [],
+      "inventory_resources": {
+        "dirt": 11,
+        "oak_planks": 3,
+        "oxeye_daisy": 2,
+        "wheat_seeds": 4,
+        "yellow_wool": 3
+      },
+      "selected_root": null,
+      "candidate_scores": [],
+      "selected_children": [],
+      "blocked": [
+        {
+          "fragment": "arena",
+          "stage": "root",
+          "reason": "missing_required: defense, stone"
+        },
+        {
+          "fragment": "camp",
+          "stage": "root",
+          "reason": "missing_required: wood"
+        },
+        {
+          "fragment": "dock",
+          "stage": "root",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "fishing_hut",
+          "stage": "root",
+          "reason": "missing_required: water, food"
+        },
+        {
+          "fragment": "inn",
+          "stage": "root",
+          "reason": "missing_required: food, trade"
+        },
+        {
+          "fragment": "library",
+          "stage": "root",
+          "reason": "missing_required: story, wood"
+        },
+        {
+          "fragment": "mine",
+          "stage": "root",
+          "reason": "missing_required: stone, ore"
+        },
+        {
+          "fragment": "temple",
+          "stage": "root",
+          "reason": "missing_required: stone, memory"
+        },
+        {
+          "fragment": "trade_post",
+          "stage": "root",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "village",
+          "stage": "root",
+          "reason": "missing_required: food, wood"
+        },
+        {
+          "fragment": "warehouse",
+          "stage": "root",
+          "reason": "missing_required: trade, wood"
+        },
+        {
+          "fragment": "workshop",
+          "stage": "root",
+          "reason": "missing_required: wood, metal"
+        },
+        {
+          "fragment": "anvil_station",
+          "stage": "fallback",
+          "reason": "missing_required: metal"
+        },
+        {
+          "fragment": "arena",
+          "stage": "fallback",
+          "reason": "missing_required: defense, stone"
+        },
+        {
+          "fragment": "arena_armory_rack",
+          "stage": "fallback",
+          "reason": "missing_required: defense, metal"
+        },
+        {
+          "fragment": "arena_training_ring",
+          "stage": "fallback",
+          "reason": "missing_required: defense"
+        },
+        {
+          "fragment": "camp",
+          "stage": "fallback",
+          "reason": "missing_required: wood"
+        },
+        {
+          "fragment": "cooking_area",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "dock",
+          "stage": "fallback",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "dock_mooring_post",
+          "stage": "fallback",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "dock_net_dryer",
+          "stage": "fallback",
+          "reason": "missing_required: fish"
+        },
+        {
+          "fragment": "farm",
+          "stage": "fallback",
+          "reason": "missing_required: food, water"
+        },
+        {
+          "fragment": "fire",
+          "stage": "fallback",
+          "reason": "missing_required: light"
+        },
+        {
+          "fragment": "fishing_boat_shed",
+          "stage": "fallback",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "fishing_drying_rack",
+          "stage": "fallback",
+          "reason": "missing_required: fish, water"
+        },
+        {
+          "fragment": "fishing_hut",
+          "stage": "fallback",
+          "reason": "missing_required: water, food"
+        },
+        {
+          "fragment": "food_stand",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "forge",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "inn",
+          "stage": "fallback",
+          "reason": "missing_required: food, trade"
+        },
+        {
+          "fragment": "inn_common_room",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "inn_store_room",
+          "stage": "fallback",
+          "reason": "missing_required: food, trade"
+        },
+        {
+          "fragment": "library",
+          "stage": "fallback",
+          "reason": "missing_required: story, wood"
+        },
+        {
+          "fragment": "library_archive_stacks",
+          "stage": "fallback",
+          "reason": "missing_required: knowledge, book"
+        },
+        {
+          "fragment": "library_reading_nook",
+          "stage": "fallback",
+          "reason": "missing_required: knowledge"
+        },
+        {
+          "fragment": "market",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "market_stall",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "merchant_cart",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "mine",
+          "stage": "fallback",
+          "reason": "missing_required: stone, ore"
+        },
+        {
+          "fragment": "mine_shaft",
+          "stage": "fallback",
+          "reason": "missing_required: stone, ore"
+        },
+        {
+          "fragment": "ore_pile",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "ore_sorting_yard",
+          "stage": "fallback",
+          "reason": "missing_required: ore"
+        },
+        {
+          "fragment": "road",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "shrine",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "smelter",
+          "stage": "fallback",
+          "reason": "missing_required: fire"
+        },
+        {
+          "fragment": "temple",
+          "stage": "fallback",
+          "reason": "missing_required: stone, memory"
+        },
+        {
+          "fragment": "temple_altar_circle",
+          "stage": "fallback",
+          "reason": "missing_required: memory, stone"
+        },
+        {
+          "fragment": "temple_prayer_pillars",
+          "stage": "fallback",
+          "reason": "missing_required: memory"
+        },
+        {
+          "fragment": "trade_post",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "trade_post_caravan_camp",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "trade_post_checkpoint_gate",
+          "stage": "fallback",
+          "reason": "missing_required: trade, travel"
+        },
+        {
+          "fragment": "village",
+          "stage": "fallback",
+          "reason": "missing_required: food, wood"
+        },
+        {
+          "fragment": "wanderer_npc",
+          "stage": "fallback",
+          "reason": "theme_filter"
+        },
+        {
+          "fragment": "warehouse",
+          "stage": "fallback",
+          "reason": "missing_required: trade, wood"
+        },
+        {
+          "fragment": "warehouse_crate_lane",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "warehouse_loading_bay",
+          "stage": "fallback",
+          "reason": "missing_required: trade, wood"
+        },
+        {
+          "fragment": "watchtower",
+          "stage": "fallback",
+          "reason": "missing_required: wood, stone"
+        },
+        {
+          "fragment": "workshop",
+          "stage": "fallback",
+          "reason": "missing_required: wood, metal"
+        },
+        {
+          "fragment": "workshop_parts_shelf",
+          "stage": "fallback",
+          "reason": "missing_required: craft"
+        },
+        {
+          "fragment": "workshop_tool_bench",
+          "stage": "fallback",
+          "reason": "missing_required: craft, wood"
+        },
+        {
+          "fragment": "vanilla:camp_storage_ext",
+          "stage": "fallback",
+          "reason": "missing_required: safe_zone"
+        },
+        {
+          "fragment": "ruins:ruins_arch",
+          "stage": "fallback",
+          "reason": "missing_required: ruin"
+        },
+        {
+          "fragment": "poetry:echo_stage",
+          "stage": "fallback",
+          "reason": "missing_required: poetry"
+        }
+      ],
+      "reasons": {
+        "selection_stage": "fallback_all",
+        "selected_root": "no_candidate",
+        "cooldown": {
+          "applied": false,
+          "window": 3,
+          "penalty_weight": 0.35,
+          "max_ratio": 0.85,
+          "recent_selected_roots": []
+        }
+      },
+      "semantic_scores": {
+        "dirt": 11,
+        "oak_planks": 3,
+        "oxeye_daisy": 2,
+        "wheat_seeds": 4,
+        "yellow_wool": 3
+      },
+      "semantic_resolution": [
+        {
+          "item": "dirt",
+          "semantic_tags": [
+            "dirt"
+          ],
+          "source": "fallback",
+          "adapter_hit": false
+        },
+        {
+          "item": "oak_planks",
+          "semantic_tags": [
+            "oak_planks"
+          ],
+          "source": "fallback",
+          "adapter_hit": false
+        },
+        {
+          "item": "oxeye_daisy",
+          "semantic_tags": [
+            "oxeye_daisy"
+          ],
+          "source": "fallback",
+          "adapter_hit": false
+        },
+        {
+          "item": "wheat_seeds",
+          "semantic_tags": [
+            "wheat_seeds"
+          ],
+          "source": "fallback",
+          "adapter_hit": false
+        },
+        {
+          "item": "yellow_wool",
+          "semantic_tags": [
+            "yellow_wool"
+          ],
+          "source": "fallback",
+          "adapter_hit": false
+        }
+      ],
+      "semantic_source": {
+        "vanilla_registry": 0,
+        "mod_map": 0,
+        "fallback": 5
+      },
+      "semantic_adapter_hits": 0,
+      "root_history": [],
+      "selection_context": {
+        "recent_selected_roots": []
+      },
+      "asset_registry_version": "1.0",
+      "selected_assets": [],
+      "asset_sources": [],
+      "asset_selection": {
+        "selected_assets": [],
+        "candidate_assets": []
+      },
+      "fragment_source": [],
+      "theme_filter": {
+        "theme": "森林营地_森林",
+        "applied": true,
+        "allowed_fragments": [
+          "vanilla:camp",
+          "vanilla:fire",
+          "vanilla:cooking_area",
+          "vanilla:road"
+        ],
+        "matched_themes": [
+          "vanilla:vanilla_safe_camp"
+        ],
+        "selected_theme": "vanilla:vanilla_safe_camp"
+      }
+    }
+  },
+  "npcs": [],
+  "bootstrap_patch": {
+    "variables": {
+      "story_world_generated": true,
+      "story_title": "森林营地"
+    },
+    "mc": {
+      "tell": "§6森林营地§r\n生成场景；森林营地",
+      "spawn": {
+        "x": -4,
+        "y": 71,
+        "z": -1,
+        "world": "world"
+      },
+      "time": "night",
+      "weather": "clear",
+      "spawns": [
+        {
+          "type": "villager",
+          "name": "营地守卫",
+          "x": -1,
+          "y": 71,
+          "z": -3,
+          "dialog": "小心森林里的怪物！",
+          "world": "world"
+        },
+        {
+          "type": "villager",
+          "name": "旅行商人",
+          "x": -8,
+          "y": 71,
+          "z": 0,
+          "dialog": "需要补给吗？我有木材和食物。",
+          "world": "world"
+        },
+        {
+          "type": "cow",
+          "name": "营地奶牛",
+          "x": 1,
+          "y": 71,
+          "z": 2,
+          "dialog": "",
+          "world": "world"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -4,
+          "y": 71,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -3,
+          "y": 71,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -4,
+          "y": 71,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -3,
+          "y": 71,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 72,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 72,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 72,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 72,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -4,
+          "y": 73,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -3,
+          "y": 73,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -4,
+          "y": 73,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -3,
+          "y": 73,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": -2,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": -2,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -5,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -4,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -3,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -5,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -4,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -3,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        }
+      ]
+    }
+  },
+  "world_patch": {
+    "variables": {
+      "story_world_generated": true,
+      "story_title": "森林营地"
+    },
+    "mc": {
+      "tell": "§6森林营地§r\n生成场景；森林营地",
+      "spawn": {
+        "x": -4,
+        "y": 71,
+        "z": -1,
+        "world": "world"
+      },
+      "time": "night",
+      "weather": "clear",
+      "spawns": [
+        {
+          "type": "villager",
+          "name": "营地守卫",
+          "x": -1,
+          "y": 71,
+          "z": -3,
+          "dialog": "小心森林里的怪物！",
+          "world": "world"
+        },
+        {
+          "type": "villager",
+          "name": "旅行商人",
+          "x": -8,
+          "y": 71,
+          "z": 0,
+          "dialog": "需要补给吗？我有木材和食物。",
+          "world": "world"
+        },
+        {
+          "type": "cow",
+          "name": "营地奶牛",
+          "x": 1,
+          "y": 71,
+          "z": 2,
+          "dialog": "",
+          "world": "world"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -4,
+          "y": 71,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -3,
+          "y": 71,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -4,
+          "y": 71,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_log",
+          "x": -3,
+          "y": 71,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 72,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 72,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -4,
+          "y": 72,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": -3,
+          "y": 72,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -4,
+          "y": 73,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -3,
+          "y": 73,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -4,
+          "y": 73,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": -3,
+          "y": 73,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": -2,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -6,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": -2,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": -1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": 0,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -2,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -5,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -4,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -3,
+          "y": 70,
+          "z": -3,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -5,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -4,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": -3,
+          "y": 70,
+          "z": 1,
+          "world": "world"
+        }
+      ]
+    }
+  },
+  "tree": null
+}

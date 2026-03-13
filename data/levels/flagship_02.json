@@ -1,0 +1,46 @@
+{
+  "id": "flagship_02",
+  "title": "旗舰关卡 · 记忆图书馆",
+  "text": [
+    "你推开图书馆的大门，尘光与书页气味一起涌来。",
+    "每一本书都像一段可被重写的记忆。"
+  ],
+  "tags": ["flagship", "library", "memory"],
+  "mood": {
+    "base": "focused",
+    "intensity": 0.45
+  },
+  "choices": [
+    {
+      "label": "继续前往风暴之山",
+      "next": "flagship_03"
+    }
+  ],
+  "meta": {
+    "source": "cloud_bootstrap",
+    "chapter": 2,
+    "word_count": 48,
+    "flagship": true
+  },
+  "world_patch": {
+    "mc": {
+      "tell": "§b[系统]§r 已进入 flagship_02：记忆图书馆。",
+      "spawn": {
+        "type": "villager",
+        "name": "档案管理员",
+        "offset": { "dx": 1, "dy": 0, "dz": 2 }
+      },
+      "_scene": {
+        "level_id": "flagship_02",
+        "title": "记忆图书馆",
+        "theme": "memory_library",
+        "scene_world": "KunmingLakeStory",
+        "teleport": { "x": 8.5, "y": 70.0, "z": 8.5, "yaw": 90.0, "pitch": 0.0 }
+      }
+    },
+    "variables": {
+      "unlocked": true,
+      "arc_position": "memory"
+    }
+  }
+}

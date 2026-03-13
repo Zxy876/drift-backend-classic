@@ -1,0 +1,1134 @@
+{
+  "id": "flagship_custom_1773371820366",
+  "title": "雨夜灯塔",
+  "text": [
+    "创建剧情 雨夜灯塔 在海边"
+  ],
+  "tags": [],
+  "mood": {
+    "base": "calm",
+    "intensity": 0.5
+  },
+  "choices": [],
+  "meta": {
+    "trng_transaction": {
+      "tx_id": "tx_50e2e1eb38fa",
+      "base_state_hash": "befe6682a6c32ed55d288ddaf40636b0ee73c37fd48bd8ec91204afa91dba85e",
+      "committed_state_hash": "b450e47a275e671dd891764d7ad74099a3233d2dc6cf18b9dff2a9bf07506cde",
+      "committed_graph_hash": "a9ecba3458ceeef3c2ee23eb77005cdc3eab274e0f7cdb8f2bc7965e75f0572a",
+      "commit_timestamp": 1773371820.370919,
+      "rule_version": "rule_v2_2",
+      "engine_version": "engine_v2_1",
+      "event_count": 2
+    },
+    "scene_generation": {
+      "scene_theme": "雨夜灯塔",
+      "scene_hint": "海边",
+      "selected_anchor": "player",
+      "initial_anchor": "player",
+      "final_anchor": "player",
+      "player_pos": {
+        "world": "world",
+        "x": 0.0,
+        "y": 70.0,
+        "z": 10.0
+      },
+      "initial_anchor_pos": {
+        "world": "world",
+        "x": 0.0,
+        "y": 70.0,
+        "z": 10.0
+      },
+      "final_anchor_pos": {
+        "world": "world",
+        "x": 0.0,
+        "y": 70.0,
+        "z": 10.0
+      },
+      "anchor_pos": {
+        "world": "world",
+        "x": 0.0,
+        "y": 70.0,
+        "z": 10.0
+      },
+      "fragments": [],
+      "event_count": 0,
+      "event_plan": [],
+      "scene_graph": {
+        "root": "",
+        "nodes": [],
+        "edges": []
+      },
+      "layout": {
+        "strategy": "radial_v1",
+        "root": "",
+        "positions": {}
+      },
+      "scene_state": {
+        "level_id": "flagship_custom_1773371820366",
+        "root": "",
+        "nodes": [],
+        "edges": [],
+        "positions": {},
+        "spawned_nodes": [],
+        "version": 1
+      },
+      "scene_diff": {
+        "added_nodes": [],
+        "added_edges": [],
+        "added_positions": {},
+        "trigger_event_keys": [
+          "npc_talk"
+        ]
+      },
+      "patch_mode": "full",
+      "incremental_event_count": 0,
+      "incremental_event_plan": [],
+      "inventory_resources": {},
+      "selected_root": null,
+      "candidate_scores": [],
+      "selected_children": [],
+      "blocked": [
+        {
+          "fragment": "arena",
+          "stage": "root",
+          "reason": "missing_required: defense, stone"
+        },
+        {
+          "fragment": "camp",
+          "stage": "root",
+          "reason": "missing_required: wood"
+        },
+        {
+          "fragment": "dock",
+          "stage": "root",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "fishing_hut",
+          "stage": "root",
+          "reason": "missing_required: water, food"
+        },
+        {
+          "fragment": "inn",
+          "stage": "root",
+          "reason": "missing_required: food, trade"
+        },
+        {
+          "fragment": "library",
+          "stage": "root",
+          "reason": "missing_required: story, wood"
+        },
+        {
+          "fragment": "mine",
+          "stage": "root",
+          "reason": "missing_required: stone, ore"
+        },
+        {
+          "fragment": "temple",
+          "stage": "root",
+          "reason": "missing_required: stone, memory"
+        },
+        {
+          "fragment": "trade_post",
+          "stage": "root",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "village",
+          "stage": "root",
+          "reason": "missing_required: food, wood"
+        },
+        {
+          "fragment": "warehouse",
+          "stage": "root",
+          "reason": "missing_required: trade, wood"
+        },
+        {
+          "fragment": "workshop",
+          "stage": "root",
+          "reason": "missing_required: wood, metal"
+        },
+        {
+          "fragment": "anvil_station",
+          "stage": "fallback",
+          "reason": "missing_required: metal"
+        },
+        {
+          "fragment": "arena",
+          "stage": "fallback",
+          "reason": "missing_required: defense, stone"
+        },
+        {
+          "fragment": "arena_armory_rack",
+          "stage": "fallback",
+          "reason": "missing_required: defense, metal"
+        },
+        {
+          "fragment": "arena_training_ring",
+          "stage": "fallback",
+          "reason": "missing_required: defense"
+        },
+        {
+          "fragment": "camp",
+          "stage": "fallback",
+          "reason": "missing_required: wood"
+        },
+        {
+          "fragment": "cooking_area",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "dock",
+          "stage": "fallback",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "dock_mooring_post",
+          "stage": "fallback",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "dock_net_dryer",
+          "stage": "fallback",
+          "reason": "missing_required: fish"
+        },
+        {
+          "fragment": "farm",
+          "stage": "fallback",
+          "reason": "missing_required: food, water"
+        },
+        {
+          "fragment": "fire",
+          "stage": "fallback",
+          "reason": "missing_required: light"
+        },
+        {
+          "fragment": "fishing_boat_shed",
+          "stage": "fallback",
+          "reason": "missing_required: water, wood"
+        },
+        {
+          "fragment": "fishing_drying_rack",
+          "stage": "fallback",
+          "reason": "missing_required: fish, water"
+        },
+        {
+          "fragment": "fishing_hut",
+          "stage": "fallback",
+          "reason": "missing_required: water, food"
+        },
+        {
+          "fragment": "food_stand",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "forge",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "inn",
+          "stage": "fallback",
+          "reason": "missing_required: food, trade"
+        },
+        {
+          "fragment": "inn_common_room",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "inn_store_room",
+          "stage": "fallback",
+          "reason": "missing_required: food, trade"
+        },
+        {
+          "fragment": "library",
+          "stage": "fallback",
+          "reason": "missing_required: story, wood"
+        },
+        {
+          "fragment": "library_archive_stacks",
+          "stage": "fallback",
+          "reason": "missing_required: knowledge, book"
+        },
+        {
+          "fragment": "library_reading_nook",
+          "stage": "fallback",
+          "reason": "missing_required: knowledge"
+        },
+        {
+          "fragment": "market",
+          "stage": "fallback",
+          "reason": "missing_required: food"
+        },
+        {
+          "fragment": "market_stall",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "merchant_cart",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "mine",
+          "stage": "fallback",
+          "reason": "missing_required: stone, ore"
+        },
+        {
+          "fragment": "mine_shaft",
+          "stage": "fallback",
+          "reason": "missing_required: stone, ore"
+        },
+        {
+          "fragment": "ore_pile",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "ore_sorting_yard",
+          "stage": "fallback",
+          "reason": "missing_required: ore"
+        },
+        {
+          "fragment": "road",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "shrine",
+          "stage": "fallback",
+          "reason": "missing_required: stone"
+        },
+        {
+          "fragment": "smelter",
+          "stage": "fallback",
+          "reason": "missing_required: fire"
+        },
+        {
+          "fragment": "temple",
+          "stage": "fallback",
+          "reason": "missing_required: stone, memory"
+        },
+        {
+          "fragment": "temple_altar_circle",
+          "stage": "fallback",
+          "reason": "missing_required: memory, stone"
+        },
+        {
+          "fragment": "temple_prayer_pillars",
+          "stage": "fallback",
+          "reason": "missing_required: memory"
+        },
+        {
+          "fragment": "trade_post",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "trade_post_caravan_camp",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "trade_post_checkpoint_gate",
+          "stage": "fallback",
+          "reason": "missing_required: trade, travel"
+        },
+        {
+          "fragment": "village",
+          "stage": "fallback",
+          "reason": "missing_required: food, wood"
+        },
+        {
+          "fragment": "wanderer_npc",
+          "stage": "fallback",
+          "reason": "theme_filter"
+        },
+        {
+          "fragment": "warehouse",
+          "stage": "fallback",
+          "reason": "missing_required: trade, wood"
+        },
+        {
+          "fragment": "warehouse_crate_lane",
+          "stage": "fallback",
+          "reason": "missing_required: trade"
+        },
+        {
+          "fragment": "warehouse_loading_bay",
+          "stage": "fallback",
+          "reason": "missing_required: trade, wood"
+        },
+        {
+          "fragment": "watchtower",
+          "stage": "fallback",
+          "reason": "missing_required: wood, stone"
+        },
+        {
+          "fragment": "workshop",
+          "stage": "fallback",
+          "reason": "missing_required: wood, metal"
+        },
+        {
+          "fragment": "workshop_parts_shelf",
+          "stage": "fallback",
+          "reason": "missing_required: craft"
+        },
+        {
+          "fragment": "workshop_tool_bench",
+          "stage": "fallback",
+          "reason": "missing_required: craft, wood"
+        },
+        {
+          "fragment": "vanilla:camp_storage_ext",
+          "stage": "fallback",
+          "reason": "missing_required: safe_zone"
+        },
+        {
+          "fragment": "ruins:ruins_arch",
+          "stage": "fallback",
+          "reason": "missing_required: ruin"
+        },
+        {
+          "fragment": "poetry:echo_stage",
+          "stage": "fallback",
+          "reason": "missing_required: poetry"
+        }
+      ],
+      "reasons": {
+        "selection_stage": "fallback_all",
+        "selected_root": "no_candidate",
+        "cooldown": {
+          "applied": false,
+          "window": 3,
+          "penalty_weight": 0.35,
+          "max_ratio": 0.85,
+          "recent_selected_roots": []
+        }
+      },
+      "semantic_scores": {},
+      "semantic_resolution": [],
+      "semantic_source": {
+        "vanilla_registry": 0,
+        "mod_map": 0,
+        "fallback": 0
+      },
+      "semantic_adapter_hits": 0,
+      "root_history": [],
+      "selection_context": {
+        "recent_selected_roots": []
+      },
+      "asset_registry_version": "1.0",
+      "selected_assets": [
+        "beacon",
+        "bridge",
+        "camp",
+        "checkpoint",
+        "forest_path"
+      ],
+      "asset_sources": [
+        "vanilla",
+        "generated"
+      ],
+      "asset_selection": {
+        "selected_assets": [
+          "beacon",
+          "bridge",
+          "camp",
+          "checkpoint",
+          "forest_path"
+        ],
+        "candidate_assets": [
+          "beacon",
+          "bridge",
+          "camp",
+          "checkpoint",
+          "forest_path",
+          "forge",
+          "graveyard",
+          "lantern_cluster",
+          "market",
+          "poetry:falling_moon",
+          "poetry:lonely_fire",
+          "ruins",
+          "ruins:ruined_gate",
+          "ruins:ruins_arch",
+          "trial_ring",
+          "vanilla:camp_watch",
+          "watchtower"
+        ]
+      },
+      "fragment_source": [
+        {
+          "asset_id": "beacon",
+          "source": "vanilla"
+        },
+        {
+          "asset_id": "bridge",
+          "source": "vanilla"
+        },
+        {
+          "asset_id": "camp",
+          "source": "vanilla"
+        },
+        {
+          "asset_id": "checkpoint",
+          "source": "generated"
+        },
+        {
+          "asset_id": "forest_path",
+          "source": "generated"
+        }
+      ],
+      "theme_filter": {
+        "theme": "雨夜灯塔_海边",
+        "applied": true,
+        "allowed_fragments": [
+          "poetry:echo_stage",
+          "poetry:camp",
+          "poetry:shrine",
+          "poetry:wanderer_npc"
+        ],
+        "matched_themes": [
+          "poetry:poetry_night"
+        ],
+        "selected_theme": "poetry:poetry_night"
+      }
+    }
+  },
+  "npcs": [],
+  "bootstrap_patch": {
+    "variables": {
+      "story_world_generated": true,
+      "story_title": "雨夜灯塔"
+    },
+    "mc": {
+      "tell": "§6雨夜灯塔§r\n创建剧情 雨夜灯塔 在海边",
+      "spawn": {
+        "x": 10,
+        "y": 70,
+        "z": 20,
+        "world": "world"
+      },
+      "time": "night",
+      "weather": "rain",
+      "spawns": [
+        {
+          "type": "villager",
+          "name": "守塔人",
+          "x": 15,
+          "y": 70,
+          "z": 25,
+          "dialog": "暴风雨要来了，灯塔的光能指引迷途的船只。",
+          "world": "world"
+        },
+        {
+          "type": "zombie",
+          "name": "溺尸",
+          "x": -5,
+          "y": 62,
+          "z": 5,
+          "dialog": "",
+          "world": "world"
+        },
+        {
+          "type": "skeleton",
+          "name": "骷髅弓箭手",
+          "x": 20,
+          "y": 70,
+          "z": 10,
+          "dialog": "",
+          "world": "world"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 65,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 66,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 67,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 68,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 69,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 70,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 71,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 72,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 73,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 74,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 75,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 76,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 77,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 78,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 79,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 80,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": 15,
+          "y": 81,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": 15,
+          "y": 82,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": 15,
+          "y": 83,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "sea_lantern",
+          "x": 15,
+          "y": 84,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 14,
+          "y": 70,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 16,
+          "y": 70,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 15,
+          "y": 70,
+          "z": 24,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 15,
+          "y": 70,
+          "z": 26,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 14,
+          "y": 70,
+          "z": 24,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 16,
+          "y": 70,
+          "z": 24,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 14,
+          "y": 70,
+          "z": 26,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 16,
+          "y": 70,
+          "z": 26,
+          "world": "world"
+        },
+        {
+          "type": "oak_door",
+          "x": 15,
+          "y": 70,
+          "z": 27,
+          "world": "world"
+        },
+        {
+          "type": "oak_door",
+          "x": 15,
+          "y": 71,
+          "z": 27,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 0,
+          "y": 63,
+          "z": 10,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 0,
+          "y": 63,
+          "z": 15,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 5,
+          "y": 63,
+          "z": 10,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 5,
+          "y": 63,
+          "z": 15,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 10,
+          "y": 63,
+          "z": 20,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 10,
+          "y": 63,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 15,
+          "y": 63,
+          "z": 20,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 20,
+          "y": 63,
+          "z": 30,
+          "world": "world"
+        }
+      ]
+    }
+  },
+  "world_patch": {
+    "variables": {
+      "story_world_generated": true,
+      "story_title": "雨夜灯塔"
+    },
+    "mc": {
+      "tell": "§6雨夜灯塔§r\n创建剧情 雨夜灯塔 在海边",
+      "spawn": {
+        "x": 10,
+        "y": 70,
+        "z": 20,
+        "world": "world"
+      },
+      "time": "night",
+      "weather": "rain",
+      "spawns": [
+        {
+          "type": "villager",
+          "name": "守塔人",
+          "x": 15,
+          "y": 70,
+          "z": 25,
+          "dialog": "暴风雨要来了，灯塔的光能指引迷途的船只。",
+          "world": "world"
+        },
+        {
+          "type": "zombie",
+          "name": "溺尸",
+          "x": -5,
+          "y": 62,
+          "z": 5,
+          "dialog": "",
+          "world": "world"
+        },
+        {
+          "type": "skeleton",
+          "name": "骷髅弓箭手",
+          "x": 20,
+          "y": 70,
+          "z": 10,
+          "dialog": "",
+          "world": "world"
+        }
+      ],
+      "blocks": [
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 65,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 66,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 67,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 68,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 69,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 70,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 71,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 72,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 73,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 74,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 75,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 76,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 77,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 78,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 79,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "stone",
+          "x": 15,
+          "y": 80,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": 15,
+          "y": 81,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": 15,
+          "y": 82,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "glass",
+          "x": 15,
+          "y": 83,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "sea_lantern",
+          "x": 15,
+          "y": 84,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 14,
+          "y": 70,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 16,
+          "y": 70,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 15,
+          "y": 70,
+          "z": 24,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 15,
+          "y": 70,
+          "z": 26,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 14,
+          "y": 70,
+          "z": 24,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 16,
+          "y": 70,
+          "z": 24,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 14,
+          "y": 70,
+          "z": 26,
+          "world": "world"
+        },
+        {
+          "type": "oak_planks",
+          "x": 16,
+          "y": 70,
+          "z": 26,
+          "world": "world"
+        },
+        {
+          "type": "oak_door",
+          "x": 15,
+          "y": 70,
+          "z": 27,
+          "world": "world"
+        },
+        {
+          "type": "oak_door",
+          "x": 15,
+          "y": 71,
+          "z": 27,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 0,
+          "y": 63,
+          "z": 10,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 0,
+          "y": 63,
+          "z": 15,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 5,
+          "y": 63,
+          "z": 10,
+          "world": "world"
+        },
+        {
+          "type": "water",
+          "x": 5,
+          "y": 63,
+          "z": 15,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 10,
+          "y": 63,
+          "z": 20,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 10,
+          "y": 63,
+          "z": 25,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 15,
+          "y": 63,
+          "z": 20,
+          "world": "world"
+        },
+        {
+          "type": "sand",
+          "x": 20,
+          "y": 63,
+          "z": 30,
+          "world": "world"
+        }
+      ]
+    }
+  },
+  "tree": null
+}
